@@ -1,6 +1,10 @@
-# Agent Context: Uran Khatola Factory Website
+# Uran Khatola Factory website • Codex instructions
 
-This file gives an AI agent what it needs to work on this project without prior conversation history. Read it first. `README.md` has the same technical detail in a human-oriented form.
+## Working directly or with Studio
+
+Start with `git status --short --branch`, inspect relevant local changes and read `TASKS.md` and the relevant parts of `README.md`. The owner may work here directly between sessions. Preserve work in progress and check for overlapping edits before writing. Treat the backlog as context, not permission to implement it.
+
+For workshop tasks use the separate sibling repository at `../workshop/` and read its AGENTS.md. Keep private material out of this public repository. For work delegated from The Hangar, stay within the assigned scope and report changed files, checks and open questions to the coordinator. For direct work, report to Bibrak. Update `TASKS.md` when project work changes the backlog. Never assume that another session has read this conversation.
 
 ## Project Summary
 
@@ -9,11 +13,11 @@ A static personal website for Bibrak Qamar Chandio, who is building a **Van's RV
 - **Live site:** https://bibrakc.github.io/uran-khatola-factory/
 - **Repo:** https://github.com/bibrakc/uran-khatola-factory (branch `main`, GitHub Pages from the root folder)
 - **Owner/author:** Bibrak Qamar Chandio (`bibrakc@gmail.com`)
-- **Social:** YouTube, Facebook, Instagram (all `urankhatolafactory`)
+- **Social:** Bibrak Chandio on YouTube and Instagram (@bibrakchandio). Keep Uran Khatola Factory as the project name. Leave Facebook unchanged.
 
 ## Working Rules (from the owner, follow these)
 
-1. **Do not push until the owner says so.** Commit only when asked. He often asks to amend the last commit and force-push (use `--force-with-lease`) or to squash into one commit, to avoid noisy history.
+1. **Do not push until the owner says so.** Commit only when asked. Only amend, squash or force-push when explicitly requested. Use `--force-with-lease` for an authorized force-push.
 2. **Commit messages describe the content added.** Do not mention style fixes such as em-dash removal.
 3. **No em dashes in prose.** Rephrase the sentence. A `&mdash;` in the footer and a `|` in titles are fine.
 4. **Plain, simple, minimal writing in the owner's voice.** No flowery or cringe language. Fix typos and commas, but do not add content he did not say. Ask for missing facts instead of inventing them.
@@ -21,7 +25,7 @@ A static personal website for Bibrak Qamar Chandio, who is building a **Van's RV
 6. **Use "Mathieu"** (French spelling). Other names in use: Shujauddin Saqib Siddiqui (Oshkosh trip), Siddique (Houston ferry trip), Thomas (EAA 20 technical counselor), Carl, Mike (lead pilot, RV-6A), Paul (KSQL, Mooney M20C), Sergey (flight instructor).
 7. **Never mention sleep or hours of sleep** anywhere on the site.
 8. **Post date = the day the post is written**, formatted `YYYY-MM-DD` in the meta tag.
-9. **Leave `wings.html` alone.** It has gone missing from the working tree once with no known cause. If `git status` shows it deleted, restore it with `git checkout -- wings.html`.
+9. **Keep the under-construction sign on `wings.html`.** Include this page in site-wide changes such as rebranding. It has gone missing from the working tree once with no known cause. If `git status` shows it deleted, restore it with `git checkout -- wings.html`.
 10. Do not use `pip --break-system-packages` or venvs. Use the system tools (`pdftotext`, `pdftoppm`, PIL).
 
 ## Tech Stack
@@ -60,7 +64,6 @@ Fonts: Courier New (nav, meta, headers) and Georgia (body). Two-column grid, sid
   posts/YEAR/post-slug.html
   img/common/              site-wide assets (banner, new.gif, favicons, books/<book>/)
   img/YEAR/post-slug/      per-post images; folder name equals the post filename
-  workshop/                AI builder assist notes (open source; empennage/drawings/ is gitignored, Van's copyright)
 ```
 
 Navigation on every page, in this order: `Home | Build Log | Aircraft | About | Flying`. Mark the current page with `class="active"`. Books is linked from the "Links" sidebar on `index.html`.
@@ -134,6 +137,7 @@ Do not copy hour totals or post lists into docs, they go stale. The source of tr
 
 - Van's RV-8: https://www.vansaircraft.com/rv-8/
 - EAA Chapter 20: https://www.eaa20.org/
-- YouTube: https://www.youtube.com/channel/UCkw7kZ2sxUoKswTp_emBPEg
+- YouTube: https://www.youtube.com/@bibrakchandio
+- Stable channel URL: https://www.youtube.com/channel/UCkw7kZ2sxUoKswTp_emBPEg
 - Facebook: https://www.facebook.com/urankhatolafactory
-- Instagram: https://www.instagram.com/urankhatolafactory/
+- Instagram: https://www.instagram.com/bibrakchandio/

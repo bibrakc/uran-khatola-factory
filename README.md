@@ -34,16 +34,11 @@ Pure HTML + CSS. No framework, no build step, no JavaScript.
     2021/                  # per-post images, grouped by year/post-slug/
     2022/
     2026/                  # build log posts + flying posts for 2026
-  workshop/                # build planning notes (open source, drawings excluded)
-    AGENT.md               # AI builder assist instructions
-    empennage/
-      README.md
-      horizontal-stabilizer.md
-      vertical-stabilizer.md
-      rudder.md
-      elevators.md
-      drawings/            # drawing PNGs, excluded from git (Van's copyright)
 ```
+
+## Codex workflow
+
+Start Codex at the repository root for site work or in the separate sibling directory `../workshop/` for build planning. Both direct and Hangar-coordinated work use the same [website instructions](AGENTS.md) and [backlog](TASKS.md). See the local `../workshop/AGENTS.md` for aircraft questions. Review outstanding local edits before switching between sessions.
 
 ## Running Locally
 
@@ -153,9 +148,7 @@ To add a flying post:
 
 ## Workshop (AI Builder Assist)
 
-The `workshop/` folder contains build planning notes generated with AI assistance. See the blog post: [Building with an AI Co-Builder](https://bibrakc.github.io/uran-khatola-factory/posts/2026/building-with-an-ai-co-builder.html).
-
-The drawing PNG files (`workshop/empennage/drawings/`) are excluded from git as they are derived from Van's Aircraft copyrighted plans.
+Aircraft planning is maintained separately. Keep workshop notes, plans and drawings outside this website. See [Building with an AI Co-Builder](https://bibrakc.github.io/uran-khatola-factory/posts/2026/building-with-an-ai-co-builder.html) for the original workflow.
 
 ## Deployment
 
@@ -166,4 +159,4 @@ git commit -m "description of the content added"
 git push
 ```
 
-Do not push until the owner asks. See `.kiro/AGENT_CONTEXT.md` for the working rules (no em dashes, plain voice, captions on every image).
+Commit and push only when the owner asks for each action. See `AGENTS.md` for the working rules (no em dashes, plain voice, captions on every image).

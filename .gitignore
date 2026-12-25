@@ -2,7 +2,7 @@
 __pycache__/
 *.pyc
 
-# Kiro session files
+# Local session exports
 *.json
 
 # macOS
@@ -13,4 +13,4 @@ __pycache__/
 *.swo
 
 # Private workshop notes, plans, drawings — not for public repo
-workshop/empennage/drawings/
+/workshop/

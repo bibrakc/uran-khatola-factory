@@ -7,7 +7,6 @@
 - [ ] Add a missing-caption pass: a few photos in `flights-pre-2026.html` have no caption (second sunset photo, two Mount Hood photos, second Fueling photo, second checkride photo)
 - [ ] Confirm dates for photos left without a month and year in `flights-pre-2026.html`: Taylorcraft, "Autumn over Indiana", KBMG to KLWV solo cross-country, "Fueling the C172"
 - [ ] Add a favicon animation or improve the favicon
-- [ ] Add `<meta name="description">` to `flying.html`
 - [ ] Fill in the placeholder pages (`wings.html`, `fuselage.html`, `firewall-forward.html`, `finishing.html`, `avionics.html`) as the build reaches them
 
 ## Content Backlog
@@ -42,6 +41,8 @@
 - `rebuild-site.py`: hours tables, recent posts, categories, Around This Time, prev/next, NEW! badge
 - Flying section (`flying.html`) with posts: Before 2026, Oshkosh AirVenture 2026, Complex Endorsement
 - SEO: sitemap, robots.txt, Open Graph tags, canonical URLs, Google Search Console verification
-- Workshop folder (AI builder assist) and the "Building with an AI Co-Builder" post
+- Website instructions and backlog migrated from Kiro to Codex in `AGENTS.md` and `TASKS.md`
+- Workshop planning moved to a separate repository and the obsolete workshop link removed from "Building with an AI Co-Builder"
+- Bibrak Chandio byline and updated YouTube and Instagram links across the site
 - Month and year added to flying post photo captions
 - Hosted on GitHub Pages with SSH push
